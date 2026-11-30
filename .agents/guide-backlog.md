@@ -24,18 +24,18 @@
 | --- | --- | --- | --- | --- |
 | M1 | job-competency-question | 자소서 직무 역량, 직무 관련 경험 | 다섯 줄 순서·직무를 내 말로 다시 정의 | 초안(10-08, release-candidate) |
 | M2 | teamwork-experience-question | 자소서 협업 경험, 갈등 해결 경험 | 갈등의 크기보다 누구와 무엇을 맞췄는지 | 초안(10-08, release-candidate) |
-| M3 | cut-word-count | 자소서 글자 수 줄이기, 500자 자소서 | 지울 문장의 순서(교훈→수식어→배경) | 대기 |
-| M4 | first-sentence | 자소서 첫 문장, 두괄식 | 문항의 질문에 답하는 요약 문장 1개로 시작 | 대기 |
+| M3 | cut-word-count | 자소서 글자 수 줄이기, 500자 자소서 | 지울 문장의 순서(교훈→수식어→배경) | 초안(10-12, PR #6) |
+| M4 | first-sentence | 자소서 첫 문장, 두괄식 | 문항의 질문에 답하는 요약 문장 1개로 시작 | 초안(10-26, PR #26) |
 | M5 | subtitle-or-not | 자소서 소제목 | 소제목이 읽는 사람에게 하는 일과 안 다는 편이 나은 경우 | 대기 |
 | M6 | different-major | 전공 무관 직무 지원 자소서, 비전공 자소서 | 산업·전공 경험이 없어도 역량 구조로 엮기 | 대기 |
 | M7 | gap-period | 자소서 공백기 | 숨기지 않고 한 문장으로 끝내는 법 | 대기 |
 | M8 | club-activities-only | 동아리 경험 자소서, 대외활동 자소서 | 운영 숫자와 전후 비교로 직무 언어 만들기 | 대기 |
-| M9 | experience-library | 자소서 경험 정리, 자소서 돌려쓰기 | 경험 표 + 키워드, 재탕 가능한 문항 판단법 | 대기 |
+| M9 | experience-library | 자소서 경험 정리, 자소서 돌려쓰기 | 경험 표 + 키워드, 재탕 가능한 문항 판단법 | 초안(11-16, codex/guide-experience-library) |
 | M10 | one-line-positioning | 자소서 컨셉, 나를 한 문장으로 | 경험이 많은데 기억에 안 남는 자소서 | 대기 |
 | M11 | same-experience-many-questions | 자소서 같은 경험 여러 문항 | 같은 경험의 다른 장면을 쓰는 법 | 대기 |
 | M12 | social-issue-question | 자소서 사회 이슈 문항 | 의견이 아니라 직무와 닿는 관찰을 쓰기 | 대기 |
 | M13 | no-results-experience | 성과 없는 경험 자소서 | 결과 대신 논리와 역할 | 대기 |
-| M14 | rejection-review | 서류 탈락 이유, 자소서 복기 | 탈락 뒤 자소서를 다시 읽는 순서 | 대기 |
+| M14 | rejection-review | 서류 탈락 이유, 자소서 복기 | 탈락 뒤 자소서를 다시 읽는 순서 | 초안(11-23, codex/guide-rejection-review) |
 | M15 | winter-prep | 상반기 공채 준비, 자소서 미리 쓰기 | 공고가 없을 때 써 둘 수 있는 것 | 대기 |
 | M16 | intern-application | 체험형 인턴 자소서 | 신입 공채 자소서와 다른 점 | 대기 |
 
@@ -46,8 +46,8 @@
 
 | # | slug | 목표 검색어 | 관점 | 상태 |
 | --- | --- | --- | --- | --- |
-| W1 | marketing-resume | 마케팅 직무 자소서 | 마케터에게서 읽는 사람이 찾는 것(숫자로 판단, 커뮤니케이션) | 대기 |
-| W2 | service-planning-resume | 서비스 기획 자소서 | 기획자의 +α와 다직무 협업 경험 | 대기 |
+| W1 | marketing-resume | 마케팅 직무 자소서 | 마케터에게서 읽는 사람이 찾는 것(숫자로 판단, 커뮤니케이션) | 초안(10-15, PR #14) |
+| W2 | service-planning-resume | 서비스 기획 자소서 | 기획자의 +α와 다직무 협업 경험 | 초안(10-29, PR #29) |
 | W3 | sales-resume | 영업 직무 자소서, 영업관리 자소서 | 상대가 원하는 것을 읽은 경험 | 발행 |
 | W4 | hr-resume | 인사 직무 자소서 | 사람을 좋아한다는 말 대신 제도와 운영 | 대기 |
 | W5 | finance-resume | 재무·회계 직무 자소서 | 꼼꼼함을 행동으로 증명하기 | 대기 |
@@ -56,7 +56,7 @@
 | W8 | company-questions-template-3 | ○○ 자소서 문항 분석 (접수 중 공채 3) | 위와 같음 | 제외(10-09, 아래 "기업" 표로 옮김) |
 | W9 | read-company-news | 기업 분석 하는 법, 자소서 기업 분석 | 기사 10페이지 읽기: 기사는 회사가 뿌린 가이드 | 대기 |
 | W10 | read-job-posting | 채용 공고 읽는 법, 자격 요건 우대 사항 | 담당 업무의 동사를 경험 문장에 쓰기 | 대기 |
-| W11 | choose-job-role | 직무 선택, 직무 고르는 법 | 하고 싶은 일이 아니라 해 본 판단에서 고르기 | 대기 |
+| W11 | choose-job-role | 직무 선택, 직무 고르는 법 | 하고 싶은 일이 아니라 해 본 판단에서 고르기 | 발행(11-12, #48) |
 | W12 | first-half-schedule | 상반기 공채 일정, 공채 준비 순서 | 1~3월에 할 일의 순서 | 대기 |
 | W13 | company-research-depth | 회사 조사 어디까지, 자소서 기업 조사 | 다 알아야 하나, 답변으로 나오는 만큼이면 되나 | 보류(11-04, 기록이 엇갈림. 계정 주인 확인 필요) |
 
@@ -69,16 +69,16 @@
 | F1 | chatgpt-resume-prompt | ChatGPT 자소서 프롬프트 | 프롬프트보다 먼저 넣어야 하는 것(직무·공고·경험 원문) | 발행 |
 | F2 | ai-feedback-blindly | AI 자소서 첨삭 그대로 쓰면 | AI가 바꾼 문장 중 되돌려야 하는 것 | 대기 |
 | F3 | ai-plagiarism-check | AI 자소서 표절 검사, 자소서 유사도 | 검사기가 보는 것과 읽는 사람이 보는 것은 다르다 | 대기 |
-| F4 | resume-based-interview-questions | 자소서 기반 면접 질문 | 질문이 만들어지는 자리: 부풀린 곳, 한 줄로 쓴 경험 | 대기 |
+| F4 | resume-based-interview-questions | 자소서 기반 면접 질문 | 질문이 만들어지는 자리: 부풀린 곳, 한 줄로 쓴 경험 | 초안(10-22, PR #20) |
 | F5 | one-minute-intro | 면접 1분 자기소개 | 자소서의 한 문장 포지셔닝을 말로 옮기기 | 대기 |
 | F6 | last-words-interview | 면접 마지막 할 말 | 다짐 대신 확인하고 싶은 것 하나 | 대기 |
 | F7 | job-vs-executive-interview | 직무면접 임원면접 차이 | 직무면접=전문성, 임원면접=인성·간결 | 대기 |
 | F8 | pt-interview | PT 면접 준비 | 분석 틀로 과정을 보여 주기 | 대기 |
-| F9 | answer-structure | 면접 답변 구조, 두괄식 답변 | 넘버링과 1분~1분 30초 | 대기 |
+| F9 | answer-structure | 면접 답변 구조, 두괄식 답변 | 넘버링과 1분~1분 30초 | 초안(11-19, codex/guide-answer-structure) |
 | F10 | blog-import-samsung-1-2 | (이관) 삼성전자 DX 합격 후기 ①② | 네이버 블로그 원문 그대로 | 대기 |
 | F11 | ai-vs-human-review | 자소서 첨삭 AI vs 사람 | 각각이 잘 보는 것과 못 보는 것 | 대기 |
 | F12 | ai-resume-workflow | AI로 자소서 쓰는 순서 | 초안은 내가, 점검은 AI가 | 대기 |
-| F13 | interview-where-to-start | 면접 준비 방법, 면접 준비 순서 | 면접이 잡히면 뭐부터 하나 | 대기 |
+| F13 | interview-where-to-start | 면접 준비 방법, 면접 준비 순서 | 면접이 잡히면 뭐부터 하나 | 초안(11-05, PR #41) |
 | F14 | personality-questions | 인성 면접 질문, 면접 인성 질문 | 모의면접에 거의 똑같이 들어간 질문 6개 | 대기 |
 
 ## 기업 — 기업별 자소서 문항 해설 (화·금)
