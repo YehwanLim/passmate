@@ -192,3 +192,6 @@ Social Proof 마키에 사용하는 로고는 각 권리자의 상표입니다. 
 | `idis.svg` | 아이디스 | [아이디스 채용 사이트](https://careers.idis.co.kr/logo.png) | 헤더 로고 PNG를 SVG 래퍼에 |
 | `dy-group.svg` | DY그룹 | [DY 공식 홈페이지](https://www.dy.co.kr/) | 헤더 인라인 SVG |
 | `jw-group.svg` | JW그룹 | [JW홀딩스 공식 홈페이지](https://www.jw-holdings.co.kr/holdings/ko/asset/images/jw_holdings_new.png) | 헤더 로고 PNG를 SVG 래퍼에(로고 글자는 JW홀딩스) |
+| `hana-insurance.svg` | 하나손해보험 | [하나손해보험 홈페이지](https://www.hanainsure.co.kr/static/resources/web/img/img_logo.png) | 헤더 로고 PNG를 여백만 잘라 SVG 래퍼에 |
+| `hana-ti.svg` | 하나금융TI | [하나금융TI 채용 사이트](https://hanati.recruiter.co.kr/upload/76327/site/logo/202409/fb30837c-73c0-48ca-be0d-f2264755acf6.png) | 헤더 로고 PNG를 여백만 잘라 SVG 래퍼에 |
+| `hy.svg` | hy | [hy 공식 사이트](https://www.hy.co.kr/images/kr/common/hy-brand-logo.jpg) | 여백을 잘라 SVG 래퍼에 |
