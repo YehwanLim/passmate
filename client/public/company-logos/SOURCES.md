@@ -192,3 +192,10 @@ Social Proof 마키에 사용하는 로고는 각 권리자의 상표입니다. 
 | `idis.svg` | 아이디스 | [아이디스 채용 사이트](https://careers.idis.co.kr/logo.png) | 헤더 로고 PNG를 SVG 래퍼에 |
 | `dy-group.svg` | DY그룹 | [DY 공식 홈페이지](https://www.dy.co.kr/) | 헤더 인라인 SVG |
 | `jw-group.svg` | JW그룹 | [JW홀딩스 공식 홈페이지](https://www.jw-holdings.co.kr/holdings/ko/asset/images/jw_holdings_new.png) | 헤더 로고 PNG를 SVG 래퍼에(로고 글자는 JW홀딩스) |
+| `canon-korea.svg` | 캐논코리아 | [캐논코리아 홈페이지](https://kr.canon/resources/assets/img/common/logo.svg) | 헤더 로고 SVG |
+| `corning-precision-materials.svg` | 코닝정밀소재 | [코닝정밀소재 채용 사이트](https://img.inhr.co.kr/static/careerlink/DSGN/241018152349638zgK.png) | 헤더 로고 PNG를 SVG 래퍼에(글자는 CORNING) |
+| `jeil-pharm.svg` | 제일약품 | [제일약품 채용 사이트](https://infra1-static.recruiter.co.kr/builder/2025/05/13/c57c7542-c329-4ecb-abac-fabb5b3fbb38.png) | 헤더 로고 PNG를 SVG 래퍼에 |
+| `lotte-group.svg` | 롯데그룹 | [롯데그룹 채용 안내](https://lotte-36912recruit.com/img/lotte-ci.svg) | 그룹 CI SVG |
+| `sajo-foodist.svg` | 사조푸디스트 | [사조푸디스트 채용 홈페이지](https://image.ninehire.com/brand/97ca42a0-949c-11f1-8588-dd6aa75f5f81/97196f10-e191-11f1-9820-814450b1266b.png) | 헤더 로고 PNG 여백을 자르고 SVG 래퍼에 |
+| `ssangyong-enc.svg` | 쌍용건설 | [쌍용건설 홈페이지](https://www.ssyenc.com/resources/kr/images/common/logo_color.svg) | 회사 자체 로고 SVG |
+| `thn.svg` | 티에이치엔 | [티에이치엔 채용 사이트](https://infra1-static.recruiter.co.kr/builder/2025/12/30/fb271a17-26cf-49b0-8eca-63b865529a5b.png) | 헤더 로고 PNG 여백을 자르고 SVG 래퍼에 |
