@@ -192,3 +192,5 @@ Social Proof 마키에 사용하는 로고는 각 권리자의 상표입니다. 
 | `idis.svg` | 아이디스 | [아이디스 채용 사이트](https://careers.idis.co.kr/logo.png) | 헤더 로고 PNG를 SVG 래퍼에 |
 | `dy-group.svg` | DY그룹 | [DY 공식 홈페이지](https://www.dy.co.kr/) | 헤더 인라인 SVG |
 | `jw-group.svg` | JW그룹 | [JW홀딩스 공식 홈페이지](https://www.jw-holdings.co.kr/holdings/ko/asset/images/jw_holdings_new.png) | 헤더 로고 PNG를 SVG 래퍼에(로고 글자는 JW홀딩스) |
+| `samjin-pharm.svg` | 삼진제약 | [삼진제약 채용 사이트](https://infra1-static.recruiter.co.kr/builder/2025/02/19/9277b4c1-a2ed-43cc-ad14-f6e3fc385080.png) | 공식 채용 사이트 헤더 로고 PNG를 SVG 래퍼에 |
+| `nh-futures.svg` | NH선물 | [NH선물 홈페이지](https://www.futures.co.kr/images/common/logo.png) | 헤더 로고 PNG를 SVG 래퍼에 |
