@@ -192,3 +192,7 @@ Social Proof 마키에 사용하는 로고는 각 권리자의 상표입니다. 
 | `idis.svg` | 아이디스 | [아이디스 채용 사이트](https://careers.idis.co.kr/logo.png) | 헤더 로고 PNG를 SVG 래퍼에 |
 | `dy-group.svg` | DY그룹 | [DY 공식 홈페이지](https://www.dy.co.kr/) | 헤더 인라인 SVG |
 | `jw-group.svg` | JW그룹 | [JW홀딩스 공식 홈페이지](https://www.jw-holdings.co.kr/holdings/ko/asset/images/jw_holdings_new.png) | 헤더 로고 PNG를 SVG 래퍼에(로고 글자는 JW홀딩스) |
+| `naver-webtoon.svg` | 네이버웹툰 | [네이버웹툰 채용 사이트](https://recruit.webtoonscorp.com/share/tmplat/webtoon/img/logo_2025.svg) | 헤더 로고에서 말풍선만 보이게 자름 |
+| `jusung-engineering.svg` | 주성엔지니어링 | [주성엔지니어링 홈페이지](https://www.jusung.com/assets/images/common/logo_green.svg) | 회사 자체 로고 SVG |
+| `winstechnet.svg` | 윈스테크넷 | [윈스 홈페이지](https://www.wins21.com/assets/images/main/winstechnet.png) | 로고 PNG를 SVG 래퍼에 |
+| `woongjin.svg` | 웅진 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Woongjin_logo.svg) | (주)웅진 공고용, 공식 홈페이지 헤더와 같은 모양 |
