@@ -196,3 +196,5 @@ Social Proof 마키에 사용하는 로고는 각 권리자의 상표입니다. 
 | `jusung-engineering.svg` | 주성엔지니어링 | [주성엔지니어링 홈페이지](https://www.jusung.com/assets/images/common/logo_green.svg) | 회사 자체 로고 SVG |
 | `winstechnet.svg` | 윈스테크넷 | [윈스 홈페이지](https://www.wins21.com/assets/images/main/winstechnet.png) | 로고 PNG를 SVG 래퍼에 |
 | `woongjin.svg` | 웅진 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Woongjin_logo.svg) | (주)웅진 공고용, 공식 홈페이지 헤더와 같은 모양 |
+| `woorifis.svg` | 우리에프아이에스 | [우리에프아이에스 채용 홈페이지](https://image.ninehire.com/brand/722fb4d0-479e-11f1-a346-931f10a73b98/7f2b1d40-5fb4-11f1-ad02-2da23b579339.png) | 헤더 로고 PNG를 SVG 래퍼에 |
+| `kyongbo.svg` | 경보제약 | [경보제약 채용 홈페이지](https://infra1-static.recruiter.co.kr/builder/2025/04/30/c7524926-ae43-4801-a953-c02288854dbf.png) | 헤더 로고 PNG 여백을 잘라 SVG 래퍼에 |
