@@ -196,3 +196,7 @@ Social Proof 마키에 사용하는 로고는 각 권리자의 상표입니다. 
 | `jusung-engineering.svg` | 주성엔지니어링 | [주성엔지니어링 홈페이지](https://www.jusung.com/assets/images/common/logo_green.svg) | 회사 자체 로고 SVG |
 | `winstechnet.svg` | 윈스테크넷 | [윈스 홈페이지](https://www.wins21.com/assets/images/main/winstechnet.png) | 로고 PNG를 SVG 래퍼에 |
 | `woongjin.svg` | 웅진 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Woongjin_logo.svg) | (주)웅진 공고용, 공식 홈페이지 헤더와 같은 모양 |
+| `kleannara.svg` | 깨끗한나라 | [깨끗한나라 홈페이지](https://www.kleannara.com/front/ko/images/logo.png) | 헤더 로고 PNG 여백을 잘라 SVG 래퍼에 |
+| `hl-klemove.svg` | HL클레무브 | [HL Klemove 홈페이지](https://www.hlklemove.com/resource/img/hlklemove/img_ci_basic_clear_pc_2022.png) | 기본 CI PNG의 테두리·여백을 잘라 SVG 래퍼에 |
+| `hyundai-kefico.svg` | 현대케피코 | [현대케피코 홈페이지](https://www.hyundai-kefico.com/common_ko/images/logo-color.png) | 헤더 로고 PNG를 SVG 래퍼에 |
+| `satrec-initiative.svg` | 쎄트렉아이 | [쎄트렉아이 홈페이지](https://www.satreci.com/theme/responsive_satreci/include/img/top_logo_c.svg) | 회사 자체 로고 SVG |
