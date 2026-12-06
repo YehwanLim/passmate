@@ -2460,6 +2460,18 @@ export const JOB_POSTINGS: readonly JobPostingListing[] = [
     logo: "/company-logos/dy-group.svg",
   },
   {
+    slug: "hl-dni-halla-2026h2-construction",
+    company: "HL디앤아이한라",
+    shortName: "HL디앤아이한라",
+    title: "HL디앤아이한라 2026 하반기 신입사원 채용 (건축·토목·안전)",
+    subtitle: "신입 정규직 · 건축·토목·안전 3개 직무 · 근무지 전국(본사 서울 잠실)",
+    roles: "건축 · 토목 · 안전",
+    opensAt: "2026-12-05",
+    closesAt: "2026-12-10T23:59:00+09:00",
+    updated: "2026-12-06",
+    logo: "/company-logos/hl-dni-halla.svg",
+  },
+  {
     slug: "winstechnet-2026-12",
     company: "윈스테크넷",
     shortName: "윈스테크넷",
