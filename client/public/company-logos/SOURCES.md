@@ -196,3 +196,21 @@ Social Proof 마키에 사용하는 로고는 각 권리자의 상표입니다. 
 | `jusung-engineering.svg` | 주성엔지니어링 | [주성엔지니어링 홈페이지](https://www.jusung.com/assets/images/common/logo_green.svg) | 회사 자체 로고 SVG |
 | `winstechnet.svg` | 윈스테크넷 | [윈스 홈페이지](https://www.wins21.com/assets/images/main/winstechnet.png) | 로고 PNG를 SVG 래퍼에 |
 | `woongjin.svg` | 웅진 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Woongjin_logo.svg) | (주)웅진 공고용, 공식 홈페이지 헤더와 같은 모양 |
+| `hana-insurance.svg` | 하나손해보험 | [하나손해보험 홈페이지](https://www.hanainsure.co.kr/static/resources/web/img/img_logo.png) | 헤더 로고 PNG를 여백만 잘라 SVG 래퍼에 |
+| `hana-ti.svg` | 하나금융TI | [하나금융TI 채용 사이트](https://hanati.recruiter.co.kr/upload/76327/site/logo/202409/fb30837c-73c0-48ca-be0d-f2264755acf6.png) | 헤더 로고 PNG를 여백만 잘라 SVG 래퍼에 |
+| `hy.svg` | hy | [hy 공식 사이트](https://www.hy.co.kr/images/kr/common/hy-brand-logo.jpg) | 여백을 잘라 SVG 래퍼에 |
+| `canon-korea.svg` | 캐논코리아 | [캐논코리아 홈페이지](https://kr.canon/resources/assets/img/common/logo.svg) | 헤더 로고 SVG |
+| `corning-precision-materials.svg` | 코닝정밀소재 | [코닝정밀소재 채용 사이트](https://img.inhr.co.kr/static/careerlink/DSGN/241018152349638zgK.png) | 헤더 로고 PNG를 SVG 래퍼에(글자는 CORNING) |
+| `jeil-pharm.svg` | 제일약품 | [제일약품 채용 사이트](https://infra1-static.recruiter.co.kr/builder/2025/05/13/c57c7542-c329-4ecb-abac-fabb5b3fbb38.png) | 헤더 로고 PNG를 SVG 래퍼에 |
+| `lotte-group.svg` | 롯데그룹 | [롯데그룹 채용 안내](https://lotte-36912recruit.com/img/lotte-ci.svg) | 그룹 CI SVG |
+| `sajo-foodist.svg` | 사조푸디스트 | [사조푸디스트 채용 홈페이지](https://image.ninehire.com/brand/97ca42a0-949c-11f1-8588-dd6aa75f5f81/97196f10-e191-11f1-9820-814450b1266b.png) | 헤더 로고 PNG 여백을 자르고 SVG 래퍼에 |
+| `ssangyong-enc.svg` | 쌍용건설 | [쌍용건설 홈페이지](https://www.ssyenc.com/resources/kr/images/common/logo_color.svg) | 회사 자체 로고 SVG |
+| `thn.svg` | 티에이치엔 | [티에이치엔 채용 사이트](https://infra1-static.recruiter.co.kr/builder/2025/12/30/fb271a17-26cf-49b0-8eca-63b865529a5b.png) | 헤더 로고 PNG 여백을 자르고 SVG 래퍼에 |
+| `samjin-pharm.svg` | 삼진제약 | [삼진제약 채용 사이트](https://infra1-static.recruiter.co.kr/builder/2025/02/19/9277b4c1-a2ed-43cc-ad14-f6e3fc385080.png) | 공식 채용 사이트 헤더 로고 PNG를 SVG 래퍼에 |
+| `nh-futures.svg` | NH선물 | [NH선물 홈페이지](https://www.futures.co.kr/images/common/logo.png) | 헤더 로고 PNG를 SVG 래퍼에 |
+| `woorifis.svg` | 우리에프아이에스 | [우리에프아이에스 채용 홈페이지](https://image.ninehire.com/brand/722fb4d0-479e-11f1-a346-931f10a73b98/7f2b1d40-5fb4-11f1-ad02-2da23b579339.png) | 헤더 로고 PNG를 SVG 래퍼에 |
+| `kyongbo.svg` | 경보제약 | [경보제약 채용 홈페이지](https://infra1-static.recruiter.co.kr/builder/2025/04/30/c7524926-ae43-4801-a953-c02288854dbf.png) | 헤더 로고 PNG 여백을 잘라 SVG 래퍼에 |
+| `kleannara.svg` | 깨끗한나라 | [깨끗한나라 홈페이지](https://www.kleannara.com/front/ko/images/logo.png) | 헤더 로고 PNG 여백을 잘라 SVG 래퍼에 |
+| `hl-klemove.svg` | HL클레무브 | [HL Klemove 홈페이지](https://www.hlklemove.com/resource/img/hlklemove/img_ci_basic_clear_pc_2022.png) | 기본 CI PNG의 테두리·여백을 잘라 SVG 래퍼에 |
+| `hyundai-kefico.svg` | 현대케피코 | [현대케피코 홈페이지](https://www.hyundai-kefico.com/common_ko/images/logo-color.png) | 헤더 로고 PNG를 SVG 래퍼에 |
+| `satrec-initiative.svg` | 쎄트렉아이 | [쎄트렉아이 홈페이지](https://www.satreci.com/theme/responsive_satreci/include/img/top_logo_c.svg) | 회사 자체 로고 SVG |
