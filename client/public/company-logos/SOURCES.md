@@ -214,3 +214,7 @@ Social Proof 마키에 사용하는 로고는 각 권리자의 상표입니다. 
 | `hl-klemove.svg` | HL클레무브 | [HL Klemove 홈페이지](https://www.hlklemove.com/resource/img/hlklemove/img_ci_basic_clear_pc_2022.png) | 기본 CI PNG의 테두리·여백을 잘라 SVG 래퍼에 |
 | `hyundai-kefico.svg` | 현대케피코 | [현대케피코 홈페이지](https://www.hyundai-kefico.com/common_ko/images/logo-color.png) | 헤더 로고 PNG를 SVG 래퍼에 |
 | `satrec-initiative.svg` | 쎄트렉아이 | [쎄트렉아이 홈페이지](https://www.satreci.com/theme/responsive_satreci/include/img/top_logo_c.svg) | 회사 자체 로고 SVG |
+| `bgf-retail.svg` | BGF리테일 | [BGF리테일 홈페이지](https://www.bgfretail.com/assets/image/bgf-retail/retail_heaader_logo.svg) | 회사 자체 로고 SVG, viewBox 추가 |
+| `kakaopay-insurance.svg` | 카카오페이손해보험 | [카카오페이손해보험 홈페이지](https://static.kakaoinsure.com/corp/images/common/logo.svg) | 회사 자체 로고 SVG, width·height 만 숫자로 |
+| `kt-pnm.svg` | kt p&m | [kt p&m 홈페이지](https://ktpowerandmw.co.kr/data/file/SEO_image_1.png) | PNG의 여백을 잘라 SVG 래퍼에 |
+| `kyungshin-holdings.svg` | 경신홀딩스 | [경신홀딩스 홈페이지](https://www.kyungshinholdings.com/assets/images/main/logo.svg) | 회사 자체 로고 SVG |
