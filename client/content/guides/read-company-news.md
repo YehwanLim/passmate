@@ -2,7 +2,7 @@
 title: 기업 분석 하는 법, 기사에서 자소서에 옮길 것 고르기
 description: 회사 이름으로 검색한 기사에서 무엇을 적어 두고 무엇을 흘려보낼지, 그 키워드를 지원동기와 면접 답변으로 옮기는 순서예요.
 category: 자소서
-coverStyle: plain
+coverStyle: chat
 coverLabel: 기업 분석 · 커피챗 기록
 coverQuestion: 기사 열 페이지에서\n건져 올 것
 coverAnswer: 반복되는 키워드 한두 개와\n지원동기로 옮기는 네 줄
