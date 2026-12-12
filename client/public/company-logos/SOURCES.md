@@ -220,3 +220,14 @@ Social Proof 마키에 사용하는 로고는 각 권리자의 상표입니다. 
 | `kyungshin-holdings.svg` | 경신홀딩스 | [경신홀딩스 홈페이지](https://www.kyungshinholdings.com/assets/images/main/logo.svg) | 회사 자체 로고 SVG |
 | `snstech.svg` | 에스앤에스텍 | [에스앤에스텍 채용 사이트](https://opening-attachments.greetinghr.com/2025-05-20/527c0733-6876-4ae0-aa55-d5668adf9f48/s0.JPG) | 공식 채용 사이트 헤더 로고 여백을 잘라 SVG 래퍼에 |
 | `kmtc.svg` | 고려해운 | [고려해운 채용 사이트](https://infra1-static.recruiter.co.kr/builder/2026/11/10/c6b6b36f-cd40-4518-9d53-99946f343dfd.png) | 공식 채용 사이트 헤더 로고 PNG를 SVG 래퍼에 |
+| `lg-energy-solution.svg` | LG에너지솔루션 | [LG에너지솔루션 공식 페이지](https://www.lgensol.com/inc/images/symbol/ci_en.svg) | 공식 홈페이지 CI |
+| `hanwha-compound.svg` | 한화컴파운드 | [한화컴파운드 공식 페이지](http://www.hanwhacompound.co.kr/webapp/mod/img/common/logo.gif) | GIF(181x45)를 SVG 래퍼에 |
+| `sk-ecoplant-materials.svg` | SK에코플랜트 머티리얼즈 | [SK에코플랜트 머티리얼즈 공식 페이지](https://careers.sk-materials.com/content/images/common/header-ci-black.png) | 채용 사이트 헤더 로고 |
+| `dongsuh-holdings.svg` | 동서 | [동서 공식 페이지](https://www.dongsuh.com/kor/images/common/headerLogo.png) | PNG를 SVG 래퍼에. 동서식품 로고와 별개 |
+| `kyungnong.svg` | 경농 | [경농 공식 페이지](http://www.knco.co.kr/wordpress/wp-content/uploads/2019/04/knco_logo.png) | PNG를 SVG 래퍼에 |
+| `knia.svg` | 손해보험협회 | [손해보험협회 공식 페이지](https://www.knia.or.kr/img/foot_logo.png) | PNG를 SVG 래퍼에 |
+| `ajou-univ.svg` | 아주대학교 | [아주대학교 공식 페이지](https://www.ajou.ac.kr/_res/ajou/kr/img/common/img-logo.png) | PNG를 SVG 래퍼에 |
+| `inhatc.svg` | 인하공업전문대학 | [인하공업전문대학 공식 페이지](https://www.inhatc.ac.kr/sites/kr/images/common/logo_b.png) | PNG를 SVG 래퍼에 |
+| `daehaknaeil.svg` | 대학내일 | [대학내일 공식 페이지](https://img.inhr.co.kr/static/careerlink/LOGO/231206155929674QX7.png) | 자체 채용 사이트 헤더 로고 |
+| `emart-everyday.svg` | 이마트에브리데이 | [이마트에브리데이 공식 페이지](https://job.shinsegae.com/upload/ctrtMng/kKH4VOYONlZlhoAPO1jCaD.png) | 신세계 채용 사이트의 회사 소개 로고 |
+| `bankware-global.svg` | 뱅크웨어글로벌 | [뱅크웨어글로벌 공식 페이지](https://careers.bankwareglobal.com/logo-renewal.png) | 채용 홈페이지 헤더 로고 |
