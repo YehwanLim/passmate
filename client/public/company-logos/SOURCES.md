@@ -231,3 +231,4 @@ Social Proof 마키에 사용하는 로고는 각 권리자의 상표입니다. 
 | `daehaknaeil.svg` | 대학내일 | [대학내일 공식 페이지](https://img.inhr.co.kr/static/careerlink/LOGO/231206155929674QX7.png) | 자체 채용 사이트 헤더 로고 |
 | `emart-everyday.svg` | 이마트에브리데이 | [이마트에브리데이 공식 페이지](https://job.shinsegae.com/upload/ctrtMng/kKH4VOYONlZlhoAPO1jCaD.png) | 신세계 채용 사이트의 회사 소개 로고 |
 | `bankware-global.svg` | 뱅크웨어글로벌 | [뱅크웨어글로벌 공식 페이지](https://careers.bankwareglobal.com/logo-renewal.png) | 채용 홈페이지 헤더 로고 |
+| `coupang-fulfillment.svg` | 쿠팡풀필먼트서비스 | [쿠팡 뉴스룸 채용 이미지](https://news.coupang.com/wp-content/uploads/2026/12/coupang-fulfillment-careers-start-campus-crew-261208-01.jpg) | 로고 부분만 잘라 SVG 래퍼에 |
