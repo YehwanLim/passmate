@@ -233,3 +233,7 @@ Social Proof 마키에 사용하는 로고는 각 권리자의 상표입니다. 
 | `bankware-global.svg` | 뱅크웨어글로벌 | [뱅크웨어글로벌 공식 페이지](https://careers.bankwareglobal.com/logo-renewal.png) | 채용 홈페이지 헤더 로고 |
 | `coupang-fulfillment.svg` | 쿠팡풀필먼트서비스 | [쿠팡 뉴스룸 채용 이미지](https://news.coupang.com/wp-content/uploads/2026/12/coupang-fulfillment-careers-start-campus-crew-261208-01.jpg) | 로고 부분만 잘라 SVG 래퍼에 |
 | `kim-chang.svg` | 김·장 법률사무소 | [김·장 채용 홈페이지](https://careers.kimchang.com/images/common/mo/img_sprite.png) | 헤더 로고 스프라이트에서 워드마크만 잘라 SVG 래퍼에 |
+| `mgcapital.svg` | MG캐피탈 | [MG캐피탈 홈페이지](https://www.mgcap.co.kr/docs/images/top/mgcap_topLogo.png) | PNG를 잘라 SVG 래퍼에 |
+| `daewon-kangup.svg` | 대원강업 | [현대백화점그룹 채용 홈페이지의 대원강업 공고 본문 이미지](https://recruit.ehyundai.com/crm/samu%20final.png) | 이미지에서 대원강업 로고만 잘라 SVG 래퍼에 |
+| `eugene-futures.svg` | 유진투자선물 | [유진투자선물 홈페이지](https://www.eugenefutures.com/templets/main/img/logo.png) | PNG를 잘라 SVG 래퍼에 |
+| `hanwhalife.svg` | 한화생명 | [한화생명 회사소개 사이트](https://company.hanwhalife.com/asset/images/common/logo_ko_black.png) | PNG를 SVG 래퍼에 |
