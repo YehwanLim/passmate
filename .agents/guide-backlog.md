@@ -26,7 +26,7 @@
 | M2 | teamwork-experience-question | 자소서 협업 경험, 갈등 해결 경험 | 갈등의 크기보다 누구와 무엇을 맞췄는지 | 초안(10-08, release-candidate) |
 | M3 | cut-word-count | 자소서 글자 수 줄이기, 500자 자소서 | 지울 문장의 순서(교훈→수식어→배경) | 초안(10-12, PR #6) |
 | M4 | first-sentence | 자소서 첫 문장, 두괄식 | 문항의 질문에 답하는 요약 문장 1개로 시작 | 초안(10-26, PR #26) |
-| M5 | subtitle-or-not | 자소서 소제목 | 소제목이 읽는 사람에게 하는 일과 안 다는 편이 나은 경우 | 대기 |
+| M5 | subtitle-or-not | 자소서 소제목 | 소제목이 읽는 사람에게 하는 일과 안 다는 편이 나은 경우 | 초안(12-14, codex/guide-subtitle-or-not) |
 | M6 | different-major | 전공 무관 직무 지원 자소서, 비전공 자소서 | 산업·전공 경험이 없어도 역량 구조로 엮기 | 대기 |
 | M7 | gap-period | 자소서 공백기 | 숨기지 않고 한 문장으로 끝내는 법 | 대기 |
 | M8 | club-activities-only | 동아리 경험 자소서, 대외활동 자소서 | 운영 숫자와 전후 비교로 직무 언어 만들기 | 대기 |
