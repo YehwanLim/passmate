@@ -3192,6 +3192,18 @@ export const JOB_POSTINGS: readonly JobPostingListing[] = [
     logo: "/company-logos/inhatc.svg",
   },
   {
+    slug: "gc-greencross-2027h1",
+    company: "GC녹십자",
+    shortName: "GC녹십자",
+    title: "GC녹십자 채용전제형 인턴(신입) 7개 직무 채용",
+    subtitle: "영업·사업기획·생산기획·AX·전략/경영기획(약 4개월 채용전제형 인턴)",
+    roles: "ETC·OTC 영업, Global 사업 기획, 생산기획, AX PM, 전략·경영기획(채용전제형 인턴)",
+    opensAt: "2026-12-17",
+    closesAt: "2027-01-03T23:59:00+09:00",
+    updated: "2026-12-17",
+    logo: "/company-logos/gc-group.svg",
+  },
+  {
     slug: "kimchang-it-2026-12",
     company: "김·장 법률사무소",
     shortName: "김앤장",
