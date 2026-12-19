@@ -3156,6 +3156,18 @@ export const JOB_POSTINGS: readonly JobPostingListing[] = [
     logo: "/company-logos/emart-everyday.svg",
   },
   {
+    slug: "hanju-2027",
+    company: "한주",
+    shortName: "한주",
+    title: "2027년도 (주)한주 신규직원 채용",
+    subtitle: "신입 정규직 · 울산 근무 · 사무직·기술직·기능직",
+    roles: "전산 · 품질관리 · 동력 · 계기",
+    opensAt: "2026-12-18",
+    closesAt: "2026-12-28T16:00:00+09:00",
+    updated: "2026-12-19",
+    logo: "/company-logos/hanju.svg",
+  },
+  {
     slug: "kmtc-2027-intern",
     company: "고려해운",
     shortName: "고려해운",
