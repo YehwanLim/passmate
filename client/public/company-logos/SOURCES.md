@@ -237,3 +237,4 @@ Social Proof 마키에 사용하는 로고는 각 권리자의 상표입니다. 
 | `daewon-kangup.svg` | 대원강업 | [현대백화점그룹 채용 홈페이지의 대원강업 공고 본문 이미지](https://recruit.ehyundai.com/crm/samu%20final.png) | 이미지에서 대원강업 로고만 잘라 SVG 래퍼에 |
 | `eugene-futures.svg` | 유진투자선물 | [유진투자선물 홈페이지](https://www.eugenefutures.com/templets/main/img/logo.png) | PNG를 잘라 SVG 래퍼에 |
 | `hanwhalife.svg` | 한화생명 | [한화생명 회사소개 사이트](https://company.hanwhalife.com/asset/images/common/logo_ko_black.png) | PNG를 SVG 래퍼에 |
+| `hanju.svg` | 한주 | [한주 공식 홈페이지](https://www.hanjucorp.co.kr/images/common/logo.png) | PNG를 SVG 래퍼에 |
