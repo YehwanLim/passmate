@@ -237,3 +237,6 @@ Social Proof 마키에 사용하는 로고는 각 권리자의 상표입니다. 
 | `daewon-kangup.svg` | 대원강업 | [현대백화점그룹 채용 홈페이지의 대원강업 공고 본문 이미지](https://recruit.ehyundai.com/crm/samu%20final.png) | 이미지에서 대원강업 로고만 잘라 SVG 래퍼에 |
 | `eugene-futures.svg` | 유진투자선물 | [유진투자선물 홈페이지](https://www.eugenefutures.com/templets/main/img/logo.png) | PNG를 잘라 SVG 래퍼에 |
 | `hanwhalife.svg` | 한화생명 | [한화생명 회사소개 사이트](https://company.hanwhalife.com/asset/images/common/logo_ko_black.png) | PNG를 SVG 래퍼에 |
+| `mhnco.svg` | 엠에이치앤코 | [MH&Co 채용 홈페이지](https://infra1-static.recruiter.co.kr/builder/2024/04/04/d0dc3ace-a945-43b6-ac52-9d2b794d98df.png) | 헤더 로고 PNG를 잘라 SVG 래퍼에 |
+| `hitachi-hightech-korea.svg` | 히타치하이테크코리아 | [히타치하이테크코리아 채용 홈페이지](https://www.saraminimage.co.kr/dyms/dev/446/homepage/6849205624007.png) | 헤더 로고 PNG를 잘라 SVG 래퍼에 |
+| `lt-materials.svg` | LT소재 | [LT소재 채용 홈페이지](https://infra1-static.recruiter.co.kr/builder/2025/02/26/167c9e74-3ffb-4aab-9677-e4bce520da0a.png) | 헤더 로고 PNG를 SVG 래퍼에 |
