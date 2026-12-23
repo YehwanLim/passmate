@@ -238,3 +238,4 @@ Social Proof 마키에 사용하는 로고는 각 권리자의 상표입니다. 
 | `eugene-futures.svg` | 유진투자선물 | [유진투자선물 홈페이지](https://www.eugenefutures.com/templets/main/img/logo.png) | PNG를 잘라 SVG 래퍼에 |
 | `hanwhalife.svg` | 한화생명 | [한화생명 회사소개 사이트](https://company.hanwhalife.com/asset/images/common/logo_ko_black.png) | PNG를 SVG 래퍼에 |
 | `kiwoom-capital.svg` | 키움캐피탈 | [키움캐피탈 채용사이트(사람인 등용문)](https://www.saraminimage.co.kr/dyms/dev/583/homepage/694a98a95850f.png) | 공식 채용사이트 상단 로고 PNG를 SVG 래퍼에 |
+| `seah-steel.svg` | 세아제강 | [세아제강 채용 홈페이지](https://seahsteel.recruiter.co.kr/career/jobs/138242) | 공식 채용 사이트 헤더 로고 PNG 여백을 잘라 SVG 래퍼에 |
