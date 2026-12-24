@@ -3228,6 +3228,18 @@ export const JOB_POSTINGS: readonly JobPostingListing[] = [
     logo: "/company-logos/kakaobank.svg",
   },
   {
+    slug: "e1-base-intern-2027",
+    company: "E1",
+    shortName: "E1",
+    title: "E1 2027년 기지 인턴사원 채용",
+    subtitle: "여수기지 사무 · 인턴 3개월 후 평가로 정규직 전환 (바로 정규직 아님)",
+    roles: "기지 사무(통관·행정·보안·보건관리) — 여수",
+    opensAt: "2026-12-24",
+    closesAt: "2027-01-08T23:59:00+09:00",
+    updated: "2026-12-24",
+    logo: "/company-logos/e1.svg",
+  },
+  {
     slug: "eugene-futures-it-2026-12",
     company: "유진투자선물",
     shortName: "유진투자선물",
