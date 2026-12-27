@@ -3324,6 +3324,19 @@ export const JOB_POSTINGS: readonly JobPostingListing[] = [
     logo: "/company-logos/kakaobank.svg",
   },
   {
+    slug: "samjong-kpmg-esg-intern-2027",
+    company: "삼정KPMG",
+    shortName: "삼정KPMG",
+    title: "삼정KPMG ESG R&A본부 전환형 인턴 채용",
+    subtitle: "Audit ESG R&A · 6개월 계약직 인턴(바로 정규직 아님)",
+    roles: "ESG 공시·지속가능경영보고서 자문 리서치·분석(인턴)",
+    // 공식 페이지에 접수 시작일이 없어 확인한 날을 넣었다.
+    opensAt: "2026-12-27",
+    closesAt: "2027-01-04T23:59:00+09:00",
+    updated: "2026-12-27",
+    logo: "/company-logos/samjong-kpmg.svg",
+  },
+  {
     slug: "samchully-2027-winter",
     company: "삼천리",
     shortName: "삼천리",
@@ -3394,6 +3407,18 @@ export const JOB_POSTINGS: readonly JobPostingListing[] = [
     closesAt: "2027-01-13T15:00:00+09:00",
     updated: "2026-12-16",
     logo: "/company-logos/hanwhalife.svg",
+  },
+  {
+    slug: "kakaobank-red-team-2027",
+    company: "카카오뱅크",
+    shortName: "카카오뱅크",
+    title: "카카오뱅크 모의해킹·취약점분석 담당자(Red Team) 채용",
+    subtitle: "총 경력 1년 미만이면 3개월 인턴 · 바로 정규직 아님 · 전환 가능성 있음",
+    roles: "모의해킹·취약점분석 (Security · 어플리케이션보안팀)",
+    opensAt: "2026-12-24",
+    closesAt: "2027-01-14T23:59:00+09:00",
+    updated: "2026-12-27",
+    logo: "/company-logos/kakaobank.svg",
   },
   {
     slug: "nhn-enterprise-cloud-qa-2026-11",

@@ -247,3 +247,4 @@ Social Proof 마키에 사용하는 로고는 각 권리자의 상표입니다. 
 | `e1.svg` | E1 | [E1 채용사이트 상단 로고](https://infra1-static.recruiter.co.kr/builder/2025/03/25/488992c1-b96f-49c2-974a-67bb7dd2fdd4.png) | PNG를 SVG 래퍼에 |
 | `cbs.svg` | CBS | [CBS 채용 소개 페이지](https://official.cbs.co.kr/r27/assets/cbs-logo-Ljl-JJ6q.png) | 헤더 로고 PNG를 SVG 래퍼에 |
 | `techwing.svg` | 테크윙 | [테크윙 채용 홈페이지](https://img.inhr.co.kr/static/careerlink/DSGN/250725153741478fa4.png) | 헤더 로고 PNG의 여백을 잘라 SVG 래퍼에 |
+| `samjong-kpmg.svg` | 삼정KPMG | [삼정KPMG 공식 사이트 헤더 로고](https://kpmg.com/content/experience-fragments/kpmgpublic/kr/ko/site/header/master/_jcr_content/root/header_v2_copy/logo.coreimg.svg/1754641605270/logo.svg) | 공식 SVG 그대로 |
