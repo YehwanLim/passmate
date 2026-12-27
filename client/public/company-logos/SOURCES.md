@@ -238,3 +238,12 @@ Social Proof 마키에 사용하는 로고는 각 권리자의 상표입니다. 
 | `eugene-futures.svg` | 유진투자선물 | [유진투자선물 홈페이지](https://www.eugenefutures.com/templets/main/img/logo.png) | PNG를 잘라 SVG 래퍼에 |
 | `hanwhalife.svg` | 한화생명 | [한화생명 회사소개 사이트](https://company.hanwhalife.com/asset/images/common/logo_ko_black.png) | PNG를 SVG 래퍼에 |
 | `kiwoom-capital.svg` | 키움캐피탈 | [키움캐피탈 채용사이트(사람인 등용문)](https://www.saraminimage.co.kr/dyms/dev/583/homepage/694a98a95850f.png) | 공식 채용사이트 상단 로고 PNG를 SVG 래퍼에 |
+| `koreanair-cnd.svg` | 대한항공씨앤디서비스 | [대한항공씨앤디서비스 홈페이지](https://www.koreanaircnd.com/pub/images/new_logo_2503_b.png) | PNG를 SVG 래퍼에 |
+| `hanju.svg` | 한주 | [한주 공식 홈페이지](https://www.hanjucorp.co.kr/images/common/logo.png) | PNG를 SVG 래퍼에 |
+| `mhnco.svg` | 엠에이치앤코 | [MH&Co 채용 홈페이지](https://infra1-static.recruiter.co.kr/builder/2024/04/04/d0dc3ace-a945-43b6-ac52-9d2b794d98df.png) | 헤더 로고 PNG를 잘라 SVG 래퍼에 |
+| `hitachi-hightech-korea.svg` | 히타치하이테크코리아 | [히타치하이테크코리아 채용 홈페이지](https://www.saraminimage.co.kr/dyms/dev/446/homepage/6849205624007.png) | 헤더 로고 PNG를 잘라 SVG 래퍼에 |
+| `lt-materials.svg` | LT소재 | [LT소재 채용 홈페이지](https://infra1-static.recruiter.co.kr/builder/2025/02/26/167c9e74-3ffb-4aab-9677-e4bce520da0a.png) | 헤더 로고 PNG를 SVG 래퍼에 |
+| `seah-steel.svg` | 세아제강 | [세아제강 채용 홈페이지](https://seahsteel.recruiter.co.kr/career/jobs/138242) | 공식 채용 사이트 헤더 로고 PNG 여백을 잘라 SVG 래퍼에 |
+| `e1.svg` | E1 | [E1 채용사이트 상단 로고](https://infra1-static.recruiter.co.kr/builder/2025/03/25/488992c1-b96f-49c2-974a-67bb7dd2fdd4.png) | PNG를 SVG 래퍼에 |
+| `cbs.svg` | CBS | [CBS 채용 소개 페이지](https://official.cbs.co.kr/r27/assets/cbs-logo-Ljl-JJ6q.png) | 헤더 로고 PNG를 SVG 래퍼에 |
+| `techwing.svg` | 테크윙 | [테크윙 채용 홈페이지](https://img.inhr.co.kr/static/careerlink/DSGN/250725153741478fa4.png) | 헤더 로고 PNG의 여백을 잘라 SVG 래퍼에 |
