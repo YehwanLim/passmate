@@ -248,3 +248,12 @@ Social Proof 마키에 사용하는 로고는 각 권리자의 상표입니다. 
 | `cbs.svg` | CBS | [CBS 채용 소개 페이지](https://official.cbs.co.kr/r27/assets/cbs-logo-Ljl-JJ6q.png) | 헤더 로고 PNG를 SVG 래퍼에 |
 | `techwing.svg` | 테크윙 | [테크윙 채용 홈페이지](https://img.inhr.co.kr/static/careerlink/DSGN/250725153741478fa4.png) | 헤더 로고 PNG의 여백을 잘라 SVG 래퍼에 |
 | `samjong-kpmg.svg` | 삼정KPMG | [삼정KPMG 공식 사이트 헤더 로고](https://kpmg.com/content/experience-fragments/kpmgpublic/kr/ko/site/header/master/_jcr_content/root/header_v2_copy/logo.coreimg.svg/1754641605270/logo.svg) | 공식 SVG 그대로 |
+| `sangsin-brake.svg` | 상신브레이크 | [상신브레이크 채용 홈페이지](http://recruit.sangsin.com/images/homepage/logo.gif) | 헤더 로고를 PNG로 바꿔 SVG 래퍼에 |
+| `vegemil.svg` | 정식품 | [정식품 홈페이지 헤더 로고](https://image.edaymall.com/images/dcf/vegemil/img/ico/logo.png) | PNG를 SVG 래퍼에 |
+| `suhyup-bank.svg` | Sh수협은행 | [Sh수협은행 채용 사이트](https://shbank.incruit.com/image/logo_sh.png) | PNG를 SVG 래퍼에 |
+| `pocheon-power.svg` | 포천파워 | [포천파워 공식 홈페이지](https://www.pocheonpower.com/asset/images/common/logo_w.png) | 흰 로고를 회사 사이트 밝은 헤더처럼 색 반전해 SVG 래퍼에 |
+| `yeoju-energy.svg` | 여주에너지서비스 | [여주에너지서비스 로고](https://www.skens.com/images/sub/common/yeoju-logo.png) | 여백을 잘라 SVG 래퍼에 |
+| `applied-materials.svg` | 어플라이드 머티어리얼즈 코리아 | [채용 사이트 헤더 로고](https://www.saraminimage.co.kr/dyms/dev/176/homepage/686e224657ab8.png) | PNG를 SVG 래퍼에 |
+| `kcc-silicone.svg` | KCC실리콘 | [KCC 채용 홈페이지](https://recruit.kccworld.co.kr/images/logo/kccsilicone.png) | 여백을 잘라 SVG 래퍼에 |
+| `klia.svg` | 생명보험협회 | [생명보험협회 공식 홈페이지](https://www.klia.or.kr/images/common/t_logo.jpg) | 헤더 로고 JPG를 SVG 래퍼에 |
+| `fnco.svg` | 에프앤코 | [에프앤코 채용 사이트](https://opening-attachments.greetinghr.com/2024-05-24/0f9e43db-9bb2-4459-8f6e-807b846877da/2019ver-fnco-logo-black.jpg) | 로고 JPG를 줄여 SVG 래퍼에 |
