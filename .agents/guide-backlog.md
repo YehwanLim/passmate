@@ -79,7 +79,7 @@
 | F11 | ai-vs-human-review | 자소서 첨삭 AI vs 사람 | 각각이 잘 보는 것과 못 보는 것 | 대기 |
 | F12 | ai-resume-workflow | AI로 자소서 쓰는 순서 | 초안은 내가, 점검은 AI가 | 대기 |
 | F13 | interview-where-to-start | 면접 준비 방법, 면접 준비 순서 | 면접이 잡히면 뭐부터 하나 | 초안(11-05, PR #41) |
-| F14 | personality-questions | 인성 면접 질문, 면접 인성 질문 | 모의면접에 거의 똑같이 들어간 질문 6개 | 대기 |
+| F14 | personality-questions | 인성 면접 질문, 면접 인성 질문 | 모의면접에 거의 똑같이 들어간 질문 6개 | 초안(12-25, codex/guide-personality-questions) |
 
 ## 기업 — 기업별 자소서 문항 해설 (화·금)
 
