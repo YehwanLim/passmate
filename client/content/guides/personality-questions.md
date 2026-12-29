@@ -2,7 +2,7 @@
 title: 인성 면접 질문, 모의면접에서 거듭 물었던 6가지
 description: 리더인지 팔로워인지부터 마지막 한마디까지, 모의면접 질문지에 반복해서 적혀 있던 질문과 답을 준비할 때 확인할 것을 적었어요.
 category: 자소서
-coverStyle: chat
+coverStyle: plain
 coverLabel: 면접 준비 · 모의면접 기록
 coverQuestion: 모의면접마다\n다시 나온 질문
 coverAnswer: 리더부터 마지막 한마디까지\n인성 질문 여섯 가지
