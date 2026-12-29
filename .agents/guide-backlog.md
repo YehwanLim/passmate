@@ -102,3 +102,4 @@
 | C15 | kotra-cover-letter-questions | KOTRA | 21-04 청년인턴 면접 질문 기록 | 초안(12-19, 2026 회차는 지원동기 문항만 확인) |
 | C25 | kt-cover-letter-questions | KT | 없음(커피챗 유형 근거) | 초안(12-17, 2026 8~9월 회차만 확인, 사용자 지시) |
 | C16 | samsung-c-and-t-cover-letter-questions | 삼성물산 | 없음(커피챗 유형 근거) | 초안(12-26, PR #108, 2025 상반기~2026 하반기 취업 사이트 정리 기준) |
+| C17 | samsung-sds-cover-letter-questions | 삼성SDS | 없음(커피챗 유형 근거, 삼성전자 지원 때 같은 틀 세 문항) | 초안(12-30, 2024 하반기~2026 하반기 취업 사이트 정리 기준) |
