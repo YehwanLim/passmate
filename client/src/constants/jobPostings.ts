@@ -3510,6 +3510,18 @@ export const JOB_POSTINGS: readonly JobPostingListing[] = [
     logo: "/company-logos/hyundai-welding.svg",
   },
   {
+    slug: "hanil-cement-2027-intern",
+    company: "한일시멘트",
+    shortName: "한일시멘트",
+    title: "한일시멘트 2027년 대졸 채용연계형 인턴 공개채용",
+    subtitle: "한일시멘트 · 채용연계형 인턴(4주) · 평가 후 정규직 전환 여부 결정",
+    roles: "경영지원·생산/품질·기계·전기·자원·연구",
+    opensAt: "2026-12-30",
+    closesAt: "2027-01-10T23:59:00+09:00",
+    updated: "2026-12-30",
+    logo: "/company-logos/hanil-cement.svg",
+  },
+  {
     slug: "shinhancard-2027-b2",
     company: "신한카드",
     shortName: "신한카드",
