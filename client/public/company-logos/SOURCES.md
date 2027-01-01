@@ -258,3 +258,4 @@ Social Proof 마키에 사용하는 로고는 각 권리자의 상표입니다. 
 | `klia.svg` | 생명보험협회 | [생명보험협회 공식 홈페이지](https://www.klia.or.kr/images/common/t_logo.jpg) | 헤더 로고 JPG를 SVG 래퍼에 |
 | `fnco.svg` | 에프앤코 | [에프앤코 채용 사이트](https://opening-attachments.greetinghr.com/2024-05-24/0f9e43db-9bb2-4459-8f6e-807b846877da/2019ver-fnco-logo-black.jpg) | 로고 JPG를 줄여 SVG 래퍼에 |
 | `hanil-cement.svg` | 한일시멘트 | [한일시멘트 공식 홈페이지 헤더 로고](https://www.hanilcement.com/static/img/layout/logo.png) | PNG를 SVG 래퍼에 |
+| `cj-mezzomedia.svg` | CJ메조미디어 | [CJ메조미디어 공식 홈페이지 헤더 로고](https://cjmezzomedia.com/assets/images/logo/logo-black.png) | PNG를 여백만 잘라 SVG 래퍼에 |
