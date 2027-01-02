@@ -103,3 +103,4 @@
 | C25 | kt-cover-letter-questions | KT | 없음(커피챗 유형 근거) | 초안(12-17, 2026 8~9월 회차만 확인, 사용자 지시) |
 | C16 | samsung-c-and-t-cover-letter-questions | 삼성물산 | 없음(커피챗 유형 근거) | 초안(12-26, PR #108, 2025 상반기~2026 하반기 취업 사이트 정리 기준) |
 | C17 | samsung-sds-cover-letter-questions | 삼성SDS | 없음(커피챗 유형 근거, 삼성전자 지원 때 같은 틀 세 문항) | 초안(12-30, PR #111, 2024 하반기~2026 하반기 취업 사이트 정리 기준) |
+| C18 | sk-innovation-cover-letter-questions | SK이노베이션 | 없음(커피챗 유형 근거) | 초안(01-01, PR #116, 2021~2022·2026 하반기 취업 사이트 정리 기준) |
