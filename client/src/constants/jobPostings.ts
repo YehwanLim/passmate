@@ -3522,6 +3522,18 @@ export const JOB_POSTINGS: readonly JobPostingListing[] = [
     logo: "/company-logos/hanil-cement.svg",
   },
   {
+    slug: "miwon-affiliates-2027q1",
+    company: "미원상사 및 관계사",
+    shortName: "미원상사",
+    title: "미원상사 및 관계사 2027년 1분기 각 부문 채용",
+    subtitle: "미원상사·미원스페셜티케미칼·동남합성 등 · 신입 지원 가능 직무",
+    roles: "연구개발·생산기술·품질관리·안전환경·국내영업·해외영업·고객지원·인사총무",
+    opensAt: "2027-01-01",
+    closesAt: "2027-01-10T23:59:00+09:00",
+    updated: "2027-01-01",
+    logo: "/company-logos/miwon.svg",
+  },
+  {
     slug: "shinhancard-2027-b2",
     company: "신한카드",
     shortName: "신한카드",
